@@ -36,6 +36,18 @@ With particles racing towards the end of the chamber, the charges of the field a
 
 In the case of Linac4, this destination is another accelerator, the Proton Synchrotron Booster, or PSB - where the accelerator field of Linac4 is replaced by a series of magnetic and electric fields in the PSB’s circular accelerator. The main role of this accelerator is to get the protons up to speed for the aptly named Proton Synchrotron, or PS.
 
+> ### Video Correction - Circular Accelerators
+>
+> You can view the video discussion of this correction here: [I Made a Mistake.](https://vid.neoski.uk/inst/lhc-err)
+>
+> I made a mistake: in the original video I said that the Linac4 field is replaced by a series of magnetic fields, when it is in fact replaced by magnetic _and electric_ fields! This mistake is corrected in this transcript and annotated in the video.
+>
+> Linac4 has an electric field and accelerates particles in a straight line, whereas all of the other circular colliders at CERN (the SPS, PSB, the main LHC ring, etc.) all use a combination of electric and magnetic fields. Magnetic fields are what allows us to bend particles around rings because they exert a force (and acceleration) that is perpendicular to the direction of the particles’ motion. So, for a proton travelling straight forwards, a magnetic field can bend it round and keep it going around a ring.
+>
+> However, because a magnetic field only exerts an acceleration perpendicular to a particle’s motion, we still need a force to accelerate it in a straight line to bring it up to speed - because the magnetic field will not do that. Which is where the electric field comes in. So it’s this combination of the electric and magnetic field, with electric accelerating in a straight line and the magnetic field going perpendicular to that, which then allows the physicists at CERN to bend those particles around the accelerator rings.
+>
+> That’s why the fields acting together is so important, and why I’m somewhat annoyed that I made that mistake!
+
 The PS then takes over, with protons continuing to be accelerated inside its 628 metre long ring, before they make their way to the final feeder accelerator: the Super Proton Synchrotron, or (to continue the amazing naming scheme) the SPS.
 
 Measuring 6.9 kilometres in length, and accelerating protons up to 99.9998 % the speed of light, the SPS prepares the protons for injection into the LHC. At this point, the protons circling the accelerator ring are in ‘bunches’ with over 11 trillion protons per bunch - that’s an 11 with 12 zeroes after it!
