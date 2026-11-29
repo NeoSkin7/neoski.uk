@@ -132,6 +132,9 @@
     & h4 {
       margin-top: var(--spacing-small);
     }
+    & p:last-of-type {
+      margin: 0;
+    }
   }
 
   & .footnotes p {
