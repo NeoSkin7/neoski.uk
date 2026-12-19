@@ -56,6 +56,7 @@
 @use "./imports/_position";
 @use "./imports/_opacity";
 @use "./imports/_spacing";
+@use "./imports/_tables";
 @use "./imports/_text-decoration";
 @use "./imports/_text-align";
 @use "./imports/_text-transform";
@@ -256,6 +257,6 @@ label.popup {
   line-height: var(--line-height) !important;
 }
 
-.katex-display > .katex {
+.katex-display>.katex {
   font-size: 1.2em !important;
 }

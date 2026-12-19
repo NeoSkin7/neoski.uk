@@ -9,6 +9,7 @@ th {
   padding: 0 var(--spacing-medium);
 }
 
+/*
 th:not(:first-child),
 td:not(:first-child) {
   text-align: right;
@@ -27,3 +28,4 @@ tr th {
 tbody tr:nth-child(even) {
   background-color: var(--grey-1);
 }
+*/
