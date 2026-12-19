@@ -6,12 +6,12 @@ summary: I am a digital creator and STEM educator based in the United Kingdom.
 image: /img/refuel.webp
 socialimg: /img/portrait.webp
 articles:
+  - title: "Small Change, Big Stories 02"
+    path: scbs2
   - title: "Why Does the Sky Turn Red at Sunset?"
     path: sunset
   - title: Five Climate Myths
     path: climatemyths
-  - title: "Artemis II: What Comes Next?"
-    path: artemis2next
 videos:
   - title: "What's Next For the LHC?"
     path: hilumilhc
