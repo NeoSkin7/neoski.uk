@@ -1,7 +1,7 @@
 ---
 title: "Small Change, Big Stories 02"
 date: 2026-12-19T08:00:00.000Z
-draft: "true"
+draft: "false"
 description: "I recently came into possession of some coins from Thailand, and hit upon a very intriguing topic that may just interest you too!"
 summary: "I recently came into possession of some coins from Thailand, and hit upon a very intriguing topic that may just interest you too!"
 image: /img/post/scbs2/thumb.png
@@ -25,16 +25,18 @@ The year is on the right-hand side of the coins, prefaced by the abbreviation �
 
 > ### Thai Numeral Table
 >
-> ๐ 0
-> ๑ 1
-> ๒ 2
-> ๓ 3
-> ๔ 4
-> ๕ 5
-> ๖ 6
-> ๗ 7
-> ๘ 8
-> ๙ 9
+> | Symbol | Number |
+> | :----: | :----: |
+> |   ๐    |   0    |
+> |   ๑    |   1    |
+> |   ๒    |   2    |
+> |   ๓    |   3    |
+> |   ๔    |   4    |
+> |   ๕    |   5    |
+> |   ๖    |   6    |
+> |   ๗    |   7    |
+> |   ๘    |   8    |
+> |   ๙    |   9    |
 
 ---
 
