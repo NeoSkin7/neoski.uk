@@ -4,8 +4,8 @@ date: 2025-08-10T08:00:00.000Z
 draft: "false"
 description: "As I look through the coins in my modest collection, I often think about the stories they could tell, the hands they have passed through. So I thought, what better way to tell history than through the most ubiquitous item throughout it: coins."
 summary: "As I look through the coins in my modest collection, I often think about the stories they could tell, the hands they have passed through. So I thought, what better way to tell history than through the most ubiquitous item throughout it: coins."
-image: /img/post/changehist1/thumb.png
-socialimg: /img/post/changehist1/thumb.png
+image: /img/post/scbs1/thumb.png
+socialimg: /img/post/scbs1/thumb.png
 group: ["Article"]
 ---
 
@@ -13,7 +13,7 @@ Indulge me, and join me on this short adventure...
 
 ## 1. One Penny - 1797 - King George III
 
-![The 1797 ‘Cartwheel’ Penny](/img/post/changehist1/1797-penny.png)
+![The 1797 ‘Cartwheel’ Penny](/img/post/scbs1/1797-penny.png)
 
 It is almost shocking just how much the humble penny has changed over the years, this example weighs just over 28 grams and has a diameter of 3.6 centimetres - a far cry from the 3.56 grams of today’s copper button. But, whilst the penny has shrunk, almost 230 years of history have played out; from wars and population booms to famines and coronations, the penny has been by our sides.
 
@@ -21,11 +21,11 @@ During the night of the 24th of July 1797, Admiral Horatio Nelson and 700 Britis
 
 The calm silence of the night was shattered as cannon balls and musket bullets filled the air, foiling the British assault and wounding Nelson. With Admiral Nelson bleeding profusely and his plan in tatters, the British retreated. Back on board HMS Theseus, a surgeon tended to Nelson’s wound, amputating his right arm to create the Admiral’s now famous lopsided portrait.
 
-![Admiral Nelson and His Famous Ailment](/img/post/changehist1/nelson.png "One Naval Battle and One Arm-y Battle")
+![Admiral Nelson and His Famous Ailment](/img/post/scbs1/nelson.png "One Naval Battle and One Arm-y Battle")
 
 ## 2. Six Pence - 1834 - King William IV
 
-![An 1834 Sixpence](/img/post/changehist1/1834-sixpence.png)
+![An 1834 Sixpence](/img/post/scbs1/1834-sixpence.png)
 
 The sixpence today basks in relative obscurity, being removed from circulation in 1971 when British coinage turned decimal. In the pre-decimal system, 12 pence made up a shilling and 20 shillings equalled a pound. This meant that six pence was half of a shilling and the convenient alternative to the modern (decimal) five pence. If you think the pre-decimal system was confusing, just wait until we get to farthings!
 
@@ -33,11 +33,11 @@ Slavery dominated the colonial world and formed the backbone of Tudor, Elizabeth
 
 In 1807, the Abolition of the Slave Trade Act was introduced, which put an end to the profitable transatlantic slave trade, but still did not outlaw the use of slaves across the empire. It would not be until the 1st of August 1834, when the Slavery Abolition Act of 1833 came into effect, that slavery was finally outlawed across the British Empire.
 
-![Slavery In All Its Gory Detail](/img/post/changehist1/slavery.png "A Terrible Business")
+![Slavery In All Its Gory Detail](/img/post/scbs1/slavery.png "A Terrible Business")
 
 ## 3. One Shilling - 1853 - Queen Victoria
 
-![An 1853 Shilling](/img/post/changehist1/1853-shilling.png)
+![An 1853 Shilling](/img/post/scbs1/1853-shilling.png)
 
 Queen Victoria is well-known as the second longest serving monarch in British history, with a staggering 63-year reign (only beaten by Queen Elizabeth II)! During that time, her portrait was updated three times and show how she aged over the course of her reign. This coin uses her first portrait, engraved when she was only 18, following her accession to the throne in 1838.
 
@@ -47,11 +47,11 @@ Cowpox is caused by a virus in the same family as the variola virus, which cause
 
 Smallpox was successfully eradicated by 1980 thanks to the resulting worldwide vaccination program, begun with the 1853 Act of Parliament.
 
-![The Smallpox Vaccine and Edward Jenner](/img/post/changehist1/vaccine.png "Disease Beware!")
+![The Smallpox Vaccine and Edward Jenner](/img/post/scbs1/vaccine.png "Disease Beware!")
 
 ## 4. Half Crown - 1895 - Queen Victoria
 
-![An 1895 Half Crown](/img/post/changehist1/1895-half_crown.png)
+![An 1895 Half Crown](/img/post/scbs1/1895-half_crown.png)
 
 A crown was equal to a quarter of a pound, or five shillings. If a shilling is worth twelve pence, what does that make a half crown equal to? This sounds like a horrible question from a maths lesson, but dealing with coins like this was a real problem in pre-decimal Britain. The answer: two shillings and six pence - often called two and six.
 
@@ -61,11 +61,11 @@ _The Importance of Being Earnest_ was first performed on the 14th of February 18
 
 It would take until 1967 for homosexuality to finally achieve legal status in the United Kingdom.
 
-![Oscar Wilde and Alan Turing](/img/post/changehist1/wilde.png "Icons in More Ways to Count")
+![Oscar Wilde and Alan Turing](/img/post/scbs1/wilde.png "Icons in More Ways to Count")
 
 ## 5. Farthing - 1914 - King George V
 
-![You Guessed It: A 1914 Farthing](/img/post/changehist1/1914-farthing.png)
+![You Guessed It: A 1914 Farthing](/img/post/scbs1/1914-farthing.png)
 
 You thought the penny was the most basic coin? Wrong. The farthing was the smallest denomination in the pre-decimal system (excluding the half-farthing…) worth one quarter of a penny. That makes one pound equal to 960 farthings! A farthing is perhaps most famous today for the penny-farthing bicycle, highlighting the almost comical size difference between the penny and farthing coins.
 
@@ -73,7 +73,7 @@ On the 5th of August 1914, _The London Gazette_ issued a statement from the Fore
 
 During the war, the Royal Mint turned its efforts towards manufacturing munitions and medals in aid of the war effort. Gold sovereigns, worth one pound (240 pence), were switched for the more convenient and cheaper one pound banknote during this time - the legacy of the pound note would last until 1983, when it was once again replaced by a coin.
 
-![The British Sovereign Will Win](/img/post/changehist1/ww1.png "Women Have Always Run the World")
+![The British Sovereign Will Win](/img/post/scbs1/ww1.png "Women Have Always Run the World")
 
 Perhaps this adventure was a good idea, and maybe it was not. Either way, should enough people enjoy it, then there will almost certainly be a follow up - the coins are not yet done!
 

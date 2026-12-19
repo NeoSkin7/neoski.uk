@@ -12,21 +12,18 @@
 
   /* Typography */
   --default-font:
-    "itc-souvenir-demi", Nunito Sans, -apple-system, BlinkMacSystemFont,
-    "avenir next", avenir, helvetica, "helvetica neue", ubuntu, roboto, noto,
-    "segoe ui", arial, sans-serif;
+    "itim", "itc-souvenir-demi", "nunito-sans", -apple-system,
+    BlinkMacSystemFont, "avenir next", avenir, helvetica, "helvetica neue",
+    ubuntu, roboto, noto, "segoe ui", arial, sans-serif;
   --title-font:
-    "cooper-black", Nunito Sans, -apple-system, BlinkMacSystemFont,
+    "cooper-black", "nunito-sans", -apple-system, BlinkMacSystemFont,
     "avenir next", avenir, helvetica, "helvetica neue", ubuntu, roboto, noto,
     "segoe ui", arial, sans-serif;
   --sans-font:
-    Nunito Sans, -apple-system, BlinkMacSystemFont, "avenir next", avenir,
-    helvetica, "helvetica neue", ubuntu, roboto, noto, "segoe ui", arial,
-    sans-serif;
-  --serif-font:
-    "computer-modern", Nunito Sans, -apple-system, BlinkMacSystemFont,
-    "avenir next", avenir, helvetica, "helvetica neue", ubuntu, roboto, noto,
-    "segoe ui", arial, sans-serif;
+    "noto-serif-thai", "nunito-sans", Nunito Sans, -apple-system,
+    BlinkMacSystemFont, "avenir next", avenir, helvetica, "helvetica neue",
+    ubuntu, roboto, noto, "segoe ui", arial, sans-serif;
+  --serif-font: "norasi", "computer-modern", "nunito-sans", Times, serif;
   --uppercase: uppercase;
   --initial: initial;
   --sc: small-caps;
