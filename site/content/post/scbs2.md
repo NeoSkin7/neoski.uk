@@ -56,7 +56,7 @@ There were a few reasons to favour a base-20 system, although the primary argume
 
 It is also an arbitrary choice that the position of a number determines its value, for example that the 3 in 30 represents 3 tens. The Egyptians had separate symbols for each power of ten and used the necessary number of each symbol to create the required number. This is very nearly the exact inverse of how a place value system works!
 
-Another (more classic) example of what is known as a ‘sign-value’ system is Roman numerals. In the Roman system, there are symbols for the powers of ten and of half those powers - starting $1 (\mathrm{I})$, $5 (\mathrm{V})$, $10 (\mathrm{X})$, $50 (\mathrm{L})$, $100 (\mathrm{C})$... Oddly, the Romans did not like using more than three of the same symbol and would write four as five minus one to avoid it (known as subtractive notation)! These subtractions are represented by writing a one before a five, $\mathrm{IV}=5\ (\mathrm{V})-1\ (\mathrm{I})=4$.
+Another (more classic) example of what is known as a ‘sign-value’ system is Roman numerals. In the Roman system, there are symbols for the powers of ten and of half those powers - starting $1\ (\mathrm{I})$, $5\ (\mathrm{V})$, $10\ (\mathrm{X})$, $50\ (\mathrm{L})$, $100\ (\mathrm{C})$... Oddly, the Romans did not like using more than three of the same symbol and would write four as five minus one to avoid it (known as subtractive notation)! These subtractions are represented by writing a one before a five, $\mathrm{IV}=5\ (\mathrm{V})-1\ (\mathrm{I})=4$.
 
 Luckily, Thai numerals follow both a base-10 and place-value system! So, we can interpret numbers without an extra translation.
 
