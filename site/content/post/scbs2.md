@@ -1,6 +1,6 @@
 ---
 title: "Small Change, Big Stories 02"
-date: 2026-12-20T08:00:00.000Z
+date: 2026-12-19T08:00:00.000Z
 draft: "false"
 description: "I recently came into possession of some coins from Thailand, and hit upon a very intriguing topic that may just interest you too!"
 summary: "I recently came into possession of some coins from Thailand, and hit upon a very intriguing topic that may just interest you too!"
