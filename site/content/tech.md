@@ -78,6 +78,12 @@ In probably the worst alphabetical order you will ever see, this website uses th
 - New Computer Modern
 - $\KaTeX$ Computer Modern
 
+#### Thai Fonts
+
+- Itim
+- Noto Serif Thai
+- Norasi
+
 #### Font Scripts
 
 - Google Font API
