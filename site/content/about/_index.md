@@ -13,10 +13,10 @@ articles:
   - title: Five Climate Myths
     path: climatemyths
 videos:
+  - title: "The Nobel Prize in Physics 2026"
+    path: np26
   - title: "What's Next For the LHC?"
     path: hilumilhc
   - title: "The World's Largest Physics Experiment"
     path: lhc-exp
-  - title: "The Sun, The Moon... and a Colander?"
-    path: eclipse26
 ---
