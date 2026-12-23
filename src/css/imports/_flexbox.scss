@@ -10,7 +10,7 @@
  * https://code.google.com/p/chromium/issues/detail?id=506893 */
 .flex-auto,
 .card {
-  flex: 1 1 auto;
+  flex: 1 1 0;
   min-width: 0;
   /* 1 */
   min-height: 0;
